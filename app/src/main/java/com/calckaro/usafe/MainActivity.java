@@ -111,7 +111,13 @@ public class MainActivity extends AppCompatActivity {
                 if (second != 0) {
                     return first / second;
                 } else {
-                    return 0; // Handle division by zero
+                    // Display error for division by zero
+                    display.setText("Error");
+                    currentInput = "";
+                    operator = "";
+                    firstValue = 0;
+                    isNewOperation = true;
+                    return 0;
                 }
             default:
                 return second;
